@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+*.npz
+*.pth
+*.pt
+data/
+artifacts/
+outputs/
+.env
+.env.*
