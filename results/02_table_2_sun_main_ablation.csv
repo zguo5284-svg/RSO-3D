@@ -1,0 +1,7 @@
+arm,configuration,novel_AP,base_AP,all_AP,novel_AR,base_AR,all_AR
+P0,Frozen FMAR-3D,15.91,50.34,23.92,59.79,82.10,64.98
+P1,Semantic scores + class-aware NMS,15.94,50.34,23.94,63.80,82.10,68.06
+P2,Basic features + BCE,15.92,50.34,23.93,62.50,82.10,67.06
+P3,Residual surface evidence + BCE,15.92,50.34,23.93,64.64,82.10,68.70
+P4,Basic features + BCE + instance-level objective,15.92,50.34,23.92,62.25,82.10,66.87
+P5,Full RSO-3D,15.92,50.34,23.92,63.41,82.10,67.76

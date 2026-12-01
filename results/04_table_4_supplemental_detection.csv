@@ -1,0 +1,9 @@
+dataset,arm,added_rows_value,added_rows_sample_sd,uniquely_recovered_instances_value,uniquely_recovered_instances_sample_sd,duplicate_additions_value,duplicate_additions_sample_sd,unmatched_additions_value,unmatched_additions_sample_sd,novel_AP_value,novel_AP_sample_sd,novel_AR_value,novel_AR_sample_sd
+SUN RGB-D,P0,0,,0,,0,,0,,15.9089,,59.79,
+SUN RGB-D,P1,2725,,185,,56,,2484,,15.9374,,63.80,
+SUN RGB-D,P2,6597.7,237.0,89.7,6.1,191.7,24.9,6316.3,264.7,15.9245,0.0014,62.50,0.13
+SUN RGB-D,P5,5625.0,183.5,89.7,11.5,126.0,25.2,5409.3,188.3,15.9206,0.0016,63.41,1.51
+ScanNetV2,P0,0,,0,,0,,0,,11.8169,,63.54,
+ScanNetV2,P1,1124,,98,,122,,904,,11.8456,,65.35,
+ScanNetV2,P2,2295.0,138.0,114.7,11.6,369.0,40.9,1811.3,90.2,11.8574,0.0043,65.49,0.14
+ScanNetV2,P5,1687.7,494.4,95.0,21.7,247.0,116.4,1345.7,356.9,11.8422,0.0067,65.14,0.35

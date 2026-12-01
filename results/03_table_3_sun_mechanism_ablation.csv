@@ -1,0 +1,6 @@
+arm,configuration,novel_AP,base_AP,all_AP,novel_AR,base_AR,all_AR
+A1,Same-fold fitting and scoring,15.92,50.34,23.92,64.42,82.10,68.53
+A2,Without competition from existing detections,15.92,50.34,23.92,63.25,82.10,67.63
+A3,Masked ownership-origin statistics,15.92,50.34,23.92,65.34,82.10,69.24
+A5,Without the structured excess penalty,15.93,50.34,23.93,63.71,82.10,67.99
+R1,Unsaturated recovery reward with the excess penalty retained,15.92,50.34,23.92,63.41,82.10,67.76
